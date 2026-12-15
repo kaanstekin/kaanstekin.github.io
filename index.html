@@ -23,12 +23,12 @@
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#about" data-i18n="navAbout">Hakkımda</a>
         <a href="#cadets" data-i18n="navCadets">Stajyer Paketi</a>
         <a href="#podcasts" data-i18n="navPodcasts">Podcast</a>
         <a href="#career" data-i18n="navCareer">Kariyer</a>
         <a href="#industry" data-i18n="navIndustry">Endüstri & Teknoloji</a>
         <a href="#culture" data-i18n="navCulture">Kültür & Seçki</a>
+        <a href="#about" data-i18n="navAbout">Hakkımda</a>
         <a href="#contact" data-i18n="navContact">İletişim</a>
       </nav>
 
@@ -57,11 +57,105 @@
       </div>
     </section>
 
-    <!-- About Me Section -->
-    <section id="about" class="section">
+    <!-- Cadet Ultimate Pack (İlk İçerik Bölümü) -->
+    <section id="cadets" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">01 // PROFILE</span>
+          <span class="section-tag">01 // CADET ULTIMATE PACK</span>
+          <h2 data-i18n="cadetsTitle">For Cadets — The Cadet Ultimate Pack</h2>
+          <p class="section-sub" data-i18n="cadetsSubtitle">Denizcilik yolculuğuna başlarken ihtiyacın olan her şey tek noktada.</p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-tabs" id="cadetTabs"></div>
+          <input type="search" id="resourceSearch" class="search-input" placeholder="Kaynak ara..." />
+        </div>
+
+        <div class="cards-grid" id="cadetGrid"></div>
+      </div>
+    </section>
+
+    <!-- Podcasts & Audio -->
+    <section id="podcasts" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 // AUDIO LOGBOOK</span>
+          <h2 data-i18n="podcastsTitle">Podcasts & Audio Logbook</h2>
+          <p class="section-sub" data-i18n="podcastsSubtitle"></p>
+        </div>
+
+        <div class="podcast-grid" id="podcastGrid"></div>
+      </div>
+    </section>
+
+    <!-- Career Resources -->
+    <section id="career" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 // CAREER & ACADEMIC</span>
+          <h2 data-i18n="careerTitle">Career Resources</h2>
+          <p class="section-sub" data-i18n="careerSubtitle"></p>
+        </div>
+
+        <div class="cards-grid" id="careerGrid"></div>
+      </div>
+    </section>
+
+    <!-- Industry & Technology -->
+    <section id="industry" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 // FUTURE MARITIME</span>
+          <h2 data-i18n="industryTitle">Industry & Technology</h2>
+          <p class="section-sub" data-i18n="industrySubtitle"></p>
+        </div>
+
+        <div class="cards-grid" id="industryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Maritime Culture: Books & Cinema -->
+    <section id="culture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 // MARITIME CULTURE</span>
+          <h2 data-i18n="cultureTitle">Maritime Culture — Kitap & Sinema Seçkisi</h2>
+          <p class="section-sub" data-i18n="cultureSubtitle"></p>
+        </div>
+
+        <div class="culture-split">
+          <div>
+            <h3 class="culture-col-title" data-i18n="booksHeading">Okuma Listesi</h3>
+            <div class="culture-list" id="booksList"></div>
+          </div>
+          <div>
+            <h3 class="culture-col-title" data-i18n="moviesHeading">İzleme Listesi</h3>
+            <div class="culture-list" id="moviesList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atatürk Maritime Vision -->
+    <section class="vision-banner">
+      <div class="container">
+        <div class="vision-card">
+          <div class="vision-line"></div>
+          <blockquote id="ataturkQuote"></blockquote>
+          <div class="vision-footer">
+            <strong id="ataturkAuthor">Mustafa Kemal Atatürk</strong>
+            <span>•</span>
+            <span id="ataturkNote">Türk Denizcilik Vizyonu & Mirası</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section (Sayfa Sonunda) -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06 // ABOUT THE CREATOR</span>
           <h2 data-i18n="aboutTitle">Kaptan Köşkü & Makine Dairesi Notu</h2>
         </div>
 
@@ -93,100 +187,6 @@
               <h4 data-i18n="interestsTitle">Odak Alanlarım</h4>
               <div class="tags-wrap" id="interestsList"></div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Atatürk Maritime Vision Transition -->
-    <section class="vision-banner">
-      <div class="container">
-        <div class="vision-card">
-          <div class="vision-line"></div>
-          <blockquote id="ataturkQuote"></blockquote>
-          <div class="vision-footer">
-            <strong id="ataturkAuthor">Mustafa Kemal Atatürk</strong>
-            <span>•</span>
-            <span id="ataturkNote">Türk Denizcilik Vizyonu & Mirası</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cadet Ultimate Pack -->
-    <section id="cadets" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">02 // CADET ULTIMATE PACK</span>
-          <h2 data-i18n="cadetsTitle">For Cadets — The Cadet Ultimate Pack</h2>
-          <p class="section-sub" data-i18n="cadetsSubtitle">Denizcilik yolculuğuna başlarken ihtiyacın olan her şey tek noktada.</p>
-        </div>
-
-        <div class="controls-bar">
-          <div class="filter-tabs" id="cadetTabs"></div>
-          <input type="search" id="resourceSearch" class="search-input" placeholder="Kaynak ara..." />
-        </div>
-
-        <div class="cards-grid" id="cadetGrid"></div>
-      </div>
-    </section>
-
-    <!-- Podcasts & Audio -->
-    <section id="podcasts" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">03 // AUDIO LOGBOOK</span>
-          <h2 data-i18n="podcastsTitle">Podcasts & Audio Logbook</h2>
-          <p class="section-sub" data-i18n="podcastsSubtitle"></p>
-        </div>
-
-        <div class="podcast-grid" id="podcastGrid"></div>
-      </div>
-    </section>
-
-    <!-- Career Resources -->
-    <section id="career" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">04 // CAREER & ACADEMIC</span>
-          <h2 data-i18n="careerTitle">Career Resources</h2>
-          <p class="section-sub" data-i18n="careerSubtitle"></p>
-        </div>
-
-        <div class="cards-grid" id="careerGrid"></div>
-      </div>
-    </section>
-
-    <!-- Industry & Technology -->
-    <section id="industry" class="section section-alt">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">05 // FUTURE MARITIME</span>
-          <h2 data-i18n="industryTitle">Industry & Technology</h2>
-          <p class="section-sub" data-i18n="industrySubtitle"></p>
-        </div>
-
-        <div class="cards-grid" id="industryGrid"></div>
-      </div>
-    </section>
-
-    <!-- Maritime Culture: Books & Cinema -->
-    <section id="culture" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">06 // MARITIME CULTURE</span>
-          <h2 data-i18n="cultureTitle">Maritime Culture — Kitap & Sinema Seçkisi</h2>
-          <p class="section-sub" data-i18n="cultureSubtitle"></p>
-        </div>
-
-        <div class="culture-split">
-          <div>
-            <h3 class="culture-col-title" data-i18n="booksHeading">Okuma Listesi</h3>
-            <div class="culture-list" id="booksList"></div>
-          </div>
-          <div>
-            <h3 class="culture-col-title" data-i18n="moviesHeading">İzleme Listesi</h3>
-            <div class="culture-list" id="moviesList"></div>
           </div>
         </div>
       </div>
