@@ -17,6 +17,7 @@ const SITE_DATA = {
       navPodcasts: "Podcast",
       navCareer: "Kariyer",
       navIndustry: "Endüstri & Teknoloji",
+      navNews: "Haberler",
       navCulture: "Kültür & Seçki",
       navContact: "İletişim",
       heroBadge: "DENİZCİLİK MÜHENDİSLİĞİ NOTLARI & KAYNAK MERKEZİ",
@@ -50,7 +51,9 @@ const SITE_DATA = {
       careerTitle: "Career Resources",
       careerSubtitle: "Şirket listeleri, CV/LinkedIn rehberleri, DGS kılavuzları ve sertifikalı eğitim platformları.",
       industryTitle: "Industry & Technology",
-      industrySubtitle: "Alternatif yakıtlar, karbonsuzlaşma, klas kuruluşları ve küresel denizcilik haber akışı.",
+      industrySubtitle: "Alternatif yakıtlar, karbonsuzlaşma, klas kuruluşları, makine üreticileri ve yeşil denizcilik eğitimleri.",
+      newsTitle: "Maritime News & Press",
+      newsSubtitle: "Küresel ve yerel denizcilik gündemini, filo yatırımlarını ve enerji dönüşümünü takip edebileceğin açık erişimli haber portalları.",
       cultureTitle: "Maritime Culture — Kitap & Sinema Seçkisi",
       cultureSubtitle: "Açık deniz ruhunu, mücadeleyi ve teknik merakı besleyen başucu eserleri.",
       booksHeading: "Okuma Listesi",
@@ -68,6 +71,7 @@ const SITE_DATA = {
       navPodcasts: "Podcasts",
       navCareer: "Career",
       navIndustry: "Industry & Tech",
+      navNews: "News",
       navCulture: "Culture",
       navContact: "Contact",
       heroBadge: "MARINE ENGINEERING NOTES & RESOURCE HUB",
@@ -101,7 +105,9 @@ const SITE_DATA = {
       careerTitle: "Career Resources",
       careerSubtitle: "Curated shipping company directories, CV/LinkedIn guides, academic transfer paths, and online academies.",
       industryTitle: "Industry & Technology",
-      industrySubtitle: "Alternative fuels, decarbonization insights, classification societies, and global maritime news.",
+      industrySubtitle: "Alternative fuels, decarbonization insights, classification societies, engine OEMs, and green shipping courses.",
+      newsTitle: "Maritime News & Press",
+      newsSubtitle: "Open-access global and Turkish maritime news portals covering fleet investments, safety, and energy transition.",
       cultureTitle: "Maritime Culture — Books & Cinema",
       cultureSubtitle: "Essential books and films capturing seafaring resilience, engineering curiosity, and life at sea.",
       booksHeading: "Reading List",
@@ -472,9 +478,56 @@ const SITE_DATA = {
       url: "https://academy.marineinsight.com/free-courses/marine-pollution-free/"
     },
     {
-      title: { tr: "Marine Insight — Küresel Denizcilik Haberleri", en: "Marine Insight — Global Shipping News" },
+      title: { tr: "Denizde Kadın Yayınları", en: "Women in Maritime Publications" },
       desc: {
-        tr: "Uluslararası denizcilik sektörü, filo teknolojileri, kazalar ve küresel mevzuat gelişmeleri.",
+        tr: "Denizcilik sektöründe görev alan kadın zabit ve profesyonellerin deneyimleri ve farkındalık çalışmaları.",
+        en: "Stories, interviews, and awareness publications highlighting women seafarers and maritime professionals."
+      },
+      publisher: "DARGEB",
+      type: { tr: "Yayın / Kültür", en: "Publication" },
+      lang: "TR",
+      url: "https://dargeb.com/kategori/denizde-kadin/"
+    }
+  ],
+
+  newsResources: [
+    {
+      title: { tr: "Offshore Energy — LNG, Alternative Fuels & Green Tech", en: "Offshore Energy — LNG, Alternative Fuels & Green Tech" },
+      desc: {
+        tr: "LNG, FSRU, FLNG, alternatif deniz yakıtları, yeşil denizcilik ve açık deniz enerji projeleri üzerine kapsamlı haber portalı.",
+        en: "Comprehensive news coverage on LNG, FSRU/FLNG, alternative marine fuels, green shipping, and offshore energy."
+      },
+      publisher: "Offshore Energy",
+      type: { tr: "Enerji & Denizcilik", en: "Energy & Marine" },
+      lang: "EN",
+      url: "https://www.offshore-energy.biz/"
+    },
+    {
+      title: { tr: "Splash247 — Küresel Denizcilik & Armatörlük Haberleri", en: "Splash247 — Global Maritime & Shipping News" },
+      desc: {
+        tr: "Uluslararası deniz ticareti, yeni gemi siparişleri, alternatif yakıt yatırımları ve filo gelişmeleri.",
+        en: "High-frequency global maritime journalism covering shipowners, newbuilds, decarbonization, and shipping markets."
+      },
+      publisher: "Splash247",
+      type: { tr: "Küresel Basın", en: "Global News" },
+      lang: "EN",
+      url: "https://splash247.com/"
+    },
+    {
+      title: { tr: "gCaptain — Deniz Emniyeti, Operasyon & Saha Haberleri", en: "gCaptain — Maritime Safety & Operations News" },
+      desc: {
+        tr: "Açık deniz operasyonları, deniz kazaları, mühendislik gelişmeleri ve aktif gemiadamlarına yönelik haber akışı.",
+        en: "Leading maritime portal focused on offshore operations, marine incidents, engineering, and active mariners."
+      },
+      publisher: "gCaptain",
+      type: { tr: "Operasyon & Saha", en: "Maritime Press" },
+      lang: "EN",
+      url: "https://gcaptain.com/"
+    },
+    {
+      title: { tr: "Marine Insight — Global Shipping News", en: "Marine Insight — Global Shipping News" },
+      desc: {
+        tr: "Dünya denizcilik sektöründen güncel operasyonel gelişmeler, regülasyonlar ve filo haberleri.",
         en: "Daily global maritime news covering fleet innovations, regulations, and industry developments."
       },
       publisher: "Marine Insight",
@@ -489,20 +542,31 @@ const SITE_DATA = {
         en: "Up-to-date news portal focusing on Turkish shipping, shipyards, and maritime education."
       },
       publisher: "Haber Denizde",
-      type: { tr: "Haber Portalı", en: "News" },
+      type: { tr: "Yerel Basın", en: "Local News" },
       lang: "TR",
       url: "https://www.haberdenizde.com/"
     },
     {
-      title: { tr: "Denizde Kadın Yayınları", en: "Women in Maritime Publications" },
+      title: { tr: "7Deniz — Denizcilik ve Gemi İnşa Haberleri", en: "7Deniz — Turkish Shipping & Shipbuilding News" },
       desc: {
-        tr: "Denizcilik sektöründe görev alan kadın zabit ve profesyonellerin deneyimleri ve farkındalık çalışmaları.",
-        en: "Stories, interviews, and awareness publications highlighting women seafarers and maritime professionals."
+        tr: "Türkiye gemi inşa sanayii, liman işletmeciliği ve deniz ticareti odaklı sektörel haber kaynağı.",
+        en: "Turkish maritime portal covering shipbuilding, ports, shipowners, and industry updates."
       },
-      publisher: "DARGEB",
-      type: { tr: "Yayın / Kültür", en: "Publication" },
+      publisher: "7Deniz",
+      type: { tr: "Yerel Basın", en: "Local News" },
       lang: "TR",
-      url: "https://dargeb.com/kategori/denizde-kadin/"
+      url: "https://www.7deniz.net/"
+    },
+    {
+      title: { tr: "Deniz Haber Ajansı — Sektörel Haber Akışı", en: "Deniz Haber Agency — Maritime News" },
+      desc: {
+        tr: "Türkiye ve dünya denizciliğinden günlük sıcak gelişmeler, mevzuat duyuruları ve sektörel analizler.",
+        en: "Daily breaking news, regulatory updates, and maritime sector coverage from Turkey and worldwide."
+      },
+      publisher: "Deniz Haber",
+      type: { tr: "Haber Ajansı", en: "News Agency" },
+      lang: "TR",
+      url: "https://www.denizhaber.net/"
     }
   ],
 
