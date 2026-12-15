@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=3" />
 </head>
 <body>
   <!-- Top Navigation -->
@@ -27,6 +27,7 @@
         <a href="#podcasts" data-i18n="navPodcasts">Podcast</a>
         <a href="#career" data-i18n="navCareer">Kariyer</a>
         <a href="#industry" data-i18n="navIndustry">Endüstri & Teknoloji</a>
+        <a href="#news" data-i18n="navNews">Haberler</a>
         <a href="#culture" data-i18n="navCulture">Kültür & Seçki</a>
         <a href="#about" data-i18n="navAbout">Hakkımda</a>
         <a href="#contact" data-i18n="navContact">İletişim</a>
@@ -57,7 +58,7 @@
       </div>
     </section>
 
-    <!-- Cadet Ultimate Pack (İlk İçerik Bölümü) -->
+    <!-- Cadet Ultimate Pack -->
     <section id="cadets" class="section">
       <div class="container">
         <div class="section-header">
@@ -114,11 +115,24 @@
       </div>
     </section>
 
-    <!-- Maritime Culture: Books & Cinema -->
-    <section id="culture" class="section">
+    <!-- Maritime News & Press (Yeni Bölüm) -->
+    <section id="news" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">05 // MARITIME CULTURE</span>
+          <span class="section-tag">05 // MARITIME NEWS & PRESS</span>
+          <h2 data-i18n="newsTitle">Maritime News & Press</h2>
+          <p class="section-sub" data-i18n="newsSubtitle"></p>
+        </div>
+
+        <div class="cards-grid" id="newsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Maritime Culture: Books & Cinema -->
+    <section id="culture" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06 // MARITIME CULTURE</span>
           <h2 data-i18n="cultureTitle">Maritime Culture — Kitap & Sinema Seçkisi</h2>
           <p class="section-sub" data-i18n="cultureSubtitle"></p>
         </div>
@@ -155,7 +169,7 @@
     <section id="about" class="section section-alt">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">06 // ABOUT THE CREATOR</span>
+          <span class="section-tag">07 // ABOUT THE CREATOR</span>
           <h2 data-i18n="aboutTitle">Kaptan Köşkü & Makine Dairesi Notu</h2>
         </div>
 
@@ -196,7 +210,7 @@
     <section id="contact" class="section contact-section">
       <div class="container">
         <div class="contact-box">
-          <span class="section-tag">07 // CONNECT</span>
+          <span class="section-tag">08 // CONNECT</span>
           <h2 data-i18n="contactTitle">Bağlantıda Kalalım</h2>
           <p data-i18n="contactText"></p>
           <a href="https://www.linkedin.com/in/kaanstekin/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="contactBtn">
@@ -214,7 +228,7 @@
     </div>
   </footer>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="data.js?v=3"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
