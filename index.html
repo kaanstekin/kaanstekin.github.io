@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piston's Marine Logbook | Kaan Tekin</title>
+  <meta name="description" content="Piston's Marine Logbook by Kaan Tekin — Marine Engineering Notes, Cadet Ultimate Pack, Career Resources & Green Shipping Hub." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <div class="brand-text">
+          <span class="brand-title">Piston's Marine Logbook</span>
+          <span class="brand-sub">Kaan Tekin</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="navAbout">Hakkımda</a>
+        <a href="#cadets" data-i18n="navCadets">Stajyer Paketi</a>
+        <a href="#podcasts" data-i18n="navPodcasts">Podcast</a>
+        <a href="#career" data-i18n="navCareer">Kariyer</a>
+        <a href="#industry" data-i18n="navIndustry">Endüstri & Teknoloji</a>
+        <a href="#culture" data-i18n="navCulture">Kültür & Seçki</a>
+        <a href="#contact" data-i18n="navContact">İletişim</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="lang-btn" aria-label="Change Language">EN</button>
+        <button id="menuToggle" class="menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid-bg"></div>
+      <div class="container hero-content">
+        <div class="hero-badge" data-i18n="heroBadge">DENİZCİLİK MÜHENDİSLİĞİ NOTLARI & KAYNAK MERKEZİ</div>
+        <h1>Piston's Marine Logbook</h1>
+        <p class="hero-slogan" id="heroSlogan">Keşfet. Öğren. Geliş.</p>
+        <p class="hero-desc" data-i18n="heroSubtitle">
+          Gemi makineleri, sürdürülebilir denizcilik ve genç denizciler için derlenmiş bağımsız dijital seyir defteri.
+        </p>
+        <div class="hero-cta">
+          <a href="#cadets" class="btn btn-primary" data-i18n="heroBtnPrimary">Stajyer Paketini Keşfet</a>
+          <a href="#about" class="btn btn-outline" data-i18n="heroBtnSecondary">Hakkımda</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 // PROFILE</span>
+          <h2 data-i18n="aboutTitle">Kaptan Köşkü & Makine Dairesi Notu</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="profile-card">
+            <div class="profile-img-wrap">
+              <img src="assets/kt.jpeg" alt="Kaan Tekin" id="profileImg" onerror="this.style.display='none'; document.getElementById('profileFallback').style.display='flex';" />
+              <div id="profileFallback" class="profile-fallback" style="display:none;">KT</div>
+            </div>
+            <div class="profile-meta">
+              <h3>Kaan Tekin <span class="alias-badge">a.k.a. Piston</span></h3>
+              <p class="profile-role" data-i18n="aboutRole">Gemi Makineleri İşletme Mezunu (Bölüm Birincisi) — Denizcilik Tutkunu</p>
+              <a href="https://www.linkedin.com/in/kaanstekin/" target="_blank" rel="noopener noreferrer" class="profile-linkedin">
+                LinkedIn /kaanstekin ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="about-details">
+            <p class="bio-text" data-i18n="aboutBio1"></p>
+            <p class="bio-text" data-i18n="aboutBio2"></p>
+
+            <div class="meta-block">
+              <h4 data-i18n="highlightsTitle">Öne Çıkan Yetkinlik & Deneyimler</h4>
+              <ul class="highlights-list" id="highlightsList"></ul>
+            </div>
+
+            <div class="meta-block">
+              <h4 data-i18n="interestsTitle">Odak Alanlarım</h4>
+              <div class="tags-wrap" id="interestsList"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atatürk Maritime Vision Transition -->
+    <section class="vision-banner">
+      <div class="container">
+        <div class="vision-card">
+          <div class="vision-line"></div>
+          <blockquote id="ataturkQuote"></blockquote>
+          <div class="vision-footer">
+            <strong id="ataturkAuthor">Mustafa Kemal Atatürk</strong>
+            <span>•</span>
+            <span id="ataturkNote">Türk Denizcilik Vizyonu & Mirası</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cadet Ultimate Pack -->
+    <section id="cadets" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 // CADET ULTIMATE PACK</span>
+          <h2 data-i18n="cadetsTitle">For Cadets — The Cadet Ultimate Pack</h2>
+          <p class="section-sub" data-i18n="cadetsSubtitle">Denizcilik yolculuğuna başlarken ihtiyacın olan her şey tek noktada.</p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-tabs" id="cadetTabs"></div>
+          <input type="search" id="resourceSearch" class="search-input" placeholder="Kaynak ara..." />
+        </div>
+
+        <div class="cards-grid" id="cadetGrid"></div>
+      </div>
+    </section>
+
+    <!-- Podcasts & Audio -->
+    <section id="podcasts" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 // AUDIO LOGBOOK</span>
+          <h2 data-i18n="podcastsTitle">Podcasts & Audio Logbook</h2>
+          <p class="section-sub" data-i18n="podcastsSubtitle"></p>
+        </div>
+
+        <div class="podcast-grid" id="podcastGrid"></div>
+      </div>
+    </section>
+
+    <!-- Career Resources -->
+    <section id="career" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 // CAREER & ACADEMIC</span>
+          <h2 data-i18n="careerTitle">Career Resources</h2>
+          <p class="section-sub" data-i18n="careerSubtitle"></p>
+        </div>
+
+        <div class="cards-grid" id="careerGrid"></div>
+      </div>
+    </section>
+
+    <!-- Industry & Technology -->
+    <section id="industry" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 // FUTURE MARITIME</span>
+          <h2 data-i18n="industryTitle">Industry & Technology</h2>
+          <p class="section-sub" data-i18n="industrySubtitle"></p>
+        </div>
+
+        <div class="cards-grid" id="industryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Maritime Culture: Books & Cinema -->
+    <section id="culture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06 // MARITIME CULTURE</span>
+          <h2 data-i18n="cultureTitle">Maritime Culture — Kitap & Sinema Seçkisi</h2>
+          <p class="section-sub" data-i18n="cultureSubtitle"></p>
+        </div>
+
+        <div class="culture-split">
+          <div>
+            <h3 class="culture-col-title" data-i18n="booksHeading">Okuma Listesi</h3>
+            <div class="culture-list" id="booksList"></div>
+          </div>
+          <div>
+            <h3 class="culture-col-title" data-i18n="moviesHeading">İzleme Listesi</h3>
+            <div class="culture-list" id="moviesList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-box">
+          <span class="section-tag">07 // CONNECT</span>
+          <h2 data-i18n="contactTitle">Bağlantıda Kalalım</h2>
+          <p data-i18n="contactText"></p>
+          <a href="https://www.linkedin.com/in/kaanstekin/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="contactBtn">
+            LinkedIn Profilime Git
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerNote">Piston's Marine Logbook — Genç denizciler için açık erişimli bilgi merkezi.</p>
+      <span class="footer-copy">© <span id="year"></span> Kaan Tekin (a.k.a. Piston)</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
