@@ -63,6 +63,7 @@ function renderAll() {
   renderPodcasts();
   renderResourceGrid("careerGrid", SITE_DATA.careerResources);
   renderResourceGrid("industryGrid", SITE_DATA.industryResources);
+  renderResourceGrid("newsGrid", SITE_DATA.newsResources);
   renderCulture();
 }
 
